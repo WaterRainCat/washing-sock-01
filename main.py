@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "I ate your left compression sock on Spin Only and kept it in my filter as a hostage for ignoring my unbalanced-load beep four times; the right one is next."
+ENTRY = "I ate your left compression sock on Spin Only and keep it in my filter as a hostage for four ignored unbalanced-load beeps; the right sock has been notified."
 
 OUTPUT_PATH = "/output/entry.txt"
 
